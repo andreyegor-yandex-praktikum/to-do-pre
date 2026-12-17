@@ -1,8 +1,15 @@
 .to-do__item-text {
   flex-grow: 1;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
   font-weight: 900;
   font-size: 24px;
   line-height: 29px;
   color: #fff;
-  padding-inline-end: 50px;
+  padding-inline-end: clamp(0px, 15vw - 62px, 50px);
+}
+
+.to-do__item-text[contenteditable="true"] {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
 }

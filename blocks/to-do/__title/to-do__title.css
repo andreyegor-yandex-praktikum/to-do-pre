@@ -1,10 +1,9 @@
 .to-do__title {
   font-weight: 900;
-  font-size: 60px;
-  line-height: 73px;
+  font-size: clamp(32px, 8vw, 60px);
+  line-height: 1.22;
   text-align: center;
   color: #fff;
   margin: 0;
-  padding-inline-start: 50px;
-  padding-inline-end: 50px;
+  padding-inline: clamp(0px, 15vw - 62px, 50px);
 }

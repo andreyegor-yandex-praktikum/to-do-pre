@@ -6,3 +6,14 @@
   border-radius: 5px;
   padding: 40px 45px;
 }
+
+@media (width <= 540px) {
+  .to-do__item {
+    flex-wrap: wrap;
+    padding: 20px;
+  }
+
+  .to-do__item .to-do__item-text {
+    flex-basis: 100%;
+  }
+}

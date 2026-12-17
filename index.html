@@ -14,10 +14,14 @@
           <input
             class="to-do__input"
             name="task"
+            aria-label="Новое дело"
             placeholder="Следующее дело..."
           />
           <button class="to-do__submit">Добавить</button>
         </form>
+        <p class="to-do__warning" role="status" hidden>
+          Не удалось сохранить список. Изменения видны только до перезагрузки страницы.
+        </p>
         <ul class="to-do__list"></ul>
       </section>
     </main>
